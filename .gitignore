@@ -1,0 +1,13 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor folders
+.vscode/
+.idea/
+
+# Any accidental root-level env file
+.env
+
+# Root node_modules if you ever add a root package.json
+node_modules/
